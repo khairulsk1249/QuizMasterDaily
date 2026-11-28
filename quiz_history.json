@@ -12,5 +12,13 @@
     "previous_message_id": 12,
     "published_at": "2026-11-10T16:24:46.319539+00:00",
     "category": "Islamic Knowledge"
+  },
+  {
+    "quiz_number": 3,
+    "message_id": 116,
+    "previous_message_id": 15,
+    "question_index": 2,
+    "published_at": "2026-11-28T22:20:49.812386+00:00",
+    "category": "Mathematics"
   }
 ]
