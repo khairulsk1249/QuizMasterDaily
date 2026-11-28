@@ -78,16 +78,35 @@ def make_keyboard(previous_id=None, next_id=None):
     return {"inline_keyboard": [buttons]}
 
 
+
 def update_message_navigation(message_id, previous_id=None, next_id=None):
-    keyboard = make_keyboard(previous_id=previous_id, next_id=next_id)
-    telegram(
-        "editMessageReplyMarkup",
-        {
-            "chat_id": CHANNEL,
-            "message_id": message_id,
-            "reply_markup": keyboard or {"inline_keyboard": []},
-        },
+    keyboard = make_keyboard(
+        previous_id=previous_id,
+        next_id=next_id
     )
+
+    try:
+        telegram(
+            "editMessageReplyMarkup",
+            {
+                "chat_id": CHANNEL,
+                "message_id": message_id,
+                "reply_markup": keyboard or {"inline_keyboard": []},
+            },
+        )
+    except requests.exceptions.HTTPError as exc:
+        try:
+            details = exc.response.json().get(
+                "description", exc.response.text
+            )
+        except Exception:
+            details = str(exc)
+
+        print(
+            f"WARNING: Could not update navigation "
+            f"for message {message_id}: {details}"
+        )
+
 
 
 def publish_quiz():
