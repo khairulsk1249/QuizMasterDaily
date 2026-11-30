@@ -60,5 +60,13 @@
     "question_index": 7,
     "published_at": "2026-11-30T09:56:16.322909+00:00",
     "category": "Indian GK"
+  },
+  {
+    "quiz_number": 9,
+    "message_id": 382,
+    "previous_message_id": 302,
+    "question_index": 8,
+    "published_at": "2026-11-30T23:00:29.474650+00:00",
+    "category": "Science"
   }
 ]
