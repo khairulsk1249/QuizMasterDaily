@@ -92,5 +92,13 @@
     "question_index": 11,
     "published_at": "2026-12-03T11:29:35.281214+00:00",
     "category": "Literature"
+  },
+  {
+    "quiz_number": 13,
+    "message_id": 724,
+    "previous_message_id": 722,
+    "question_index": 12,
+    "published_at": "2026-12-03T11:47:14.395035+00:00",
+    "category": "Science"
   }
 ]
