@@ -156,5 +156,13 @@
     "question_index": 19,
     "published_at": "2026-12-06T01:11:36.381990+00:00",
     "category": "Sports"
+  },
+  {
+    "quiz_number": 21,
+    "message_id": 1148,
+    "previous_message_id": 1101,
+    "question_index": 20,
+    "published_at": "2026-12-06T08:51:40.893667+00:00",
+    "category": "Literature"
   }
 ]
