@@ -180,5 +180,13 @@
     "question_index": 22,
     "published_at": "2026-12-06T23:36:46.418376+00:00",
     "category": "Sports"
+  },
+  {
+    "quiz_number": 24,
+    "message_id": 1270,
+    "previous_message_id": 1239,
+    "question_index": 23,
+    "published_at": "2026-12-07T04:35:07.611914+00:00",
+    "category": "Islamic Knowledge"
   }
 ]
