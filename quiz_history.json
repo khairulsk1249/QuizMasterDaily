@@ -196,5 +196,13 @@
     "question_index": 24,
     "published_at": "2026-12-07T16:10:24.108688+00:00",
     "category": "Mathematics"
+  },
+  {
+    "quiz_number": 26,
+    "message_id": 1419,
+    "previous_message_id": 1341,
+    "question_index": 25,
+    "published_at": "2026-12-08T04:59:56.704976+00:00",
+    "category": "History"
   }
 ]
