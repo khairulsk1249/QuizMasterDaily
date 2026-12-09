@@ -212,5 +212,13 @@
     "question_index": 26,
     "published_at": "2026-12-09T02:02:46.228487+00:00",
     "category": "Indian GK"
+  },
+  {
+    "quiz_number": 28,
+    "message_id": 1626,
+    "previous_message_id": 1549,
+    "question_index": 27,
+    "published_at": "2026-12-09T14:41:13.729044+00:00",
+    "category": "Indian GK"
   }
 ]
