@@ -276,5 +276,13 @@
     "question_index": 34,
     "published_at": "2026-12-13T23:25:51.193088+00:00",
     "category": "Sports"
+  },
+  {
+    "quiz_number": 36,
+    "message_id": 2340,
+    "previous_message_id": 2274,
+    "question_index": 35,
+    "published_at": "2026-12-14T10:55:13.018217+00:00",
+    "category": "Mathematics"
   }
 ]
