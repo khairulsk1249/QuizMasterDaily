@@ -316,5 +316,13 @@
     "question_index": 39,
     "published_at": "2026-12-16T22:28:43.827070+00:00",
     "category": "Technology"
+  },
+  {
+    "quiz_number": 41,
+    "message_id": 2729,
+    "previous_message_id": 2703,
+    "question_index": 40,
+    "published_at": "2026-12-17T02:41:54.653945+00:00",
+    "category": "Islamic Knowledge"
   }
 ]
