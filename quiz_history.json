@@ -324,5 +324,13 @@
     "question_index": 40,
     "published_at": "2026-12-17T02:41:54.653945+00:00",
     "category": "Islamic Knowledge"
+  },
+  {
+    "quiz_number": 42,
+    "message_id": 2767,
+    "previous_message_id": 2729,
+    "question_index": 41,
+    "published_at": "2026-12-17T08:54:05.718421+00:00",
+    "category": "Indian GK"
   }
 ]
