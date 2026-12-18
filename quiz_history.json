@@ -356,5 +356,13 @@
     "question_index": 44,
     "published_at": "2026-12-17T23:18:18.530314+00:00",
     "category": "Islamic Knowledge"
+  },
+  {
+    "quiz_number": 46,
+    "message_id": 2877,
+    "previous_message_id": 2856,
+    "question_index": 45,
+    "published_at": "2026-12-18T02:29:56.100821+00:00",
+    "category": "Geography"
   }
 ]
