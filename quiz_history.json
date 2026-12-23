@@ -564,5 +564,13 @@
     "question_index": 70,
     "published_at": "2026-12-23T09:39:08.875273+00:00",
     "category": "Science"
+  },
+  {
+    "quiz_number": 72,
+    "message_id": 3715,
+    "previous_message_id": 3671,
+    "question_index": 71,
+    "published_at": "2026-12-23T16:51:56.090236+00:00",
+    "category": "History"
   }
 ]
