@@ -572,5 +572,13 @@
     "question_index": 71,
     "published_at": "2026-12-23T16:51:56.090236+00:00",
     "category": "History"
+  },
+  {
+    "quiz_number": 73,
+    "message_id": 3745,
+    "previous_message_id": 3715,
+    "question_index": 72,
+    "published_at": "2026-12-23T21:40:15.574809+00:00",
+    "category": "Sports"
   }
 ]
