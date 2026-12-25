@@ -628,5 +628,13 @@
     "question_index": 78,
     "published_at": "2026-12-25T07:18:13.102358+00:00",
     "category": "Indian GK"
+  },
+  {
+    "quiz_number": 80,
+    "message_id": 3999,
+    "previous_message_id": 3952,
+    "question_index": 79,
+    "published_at": "2026-12-25T14:53:29.642890+00:00",
+    "category": "Geography"
   }
 ]
