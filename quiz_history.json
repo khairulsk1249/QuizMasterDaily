@@ -692,5 +692,13 @@
     "question_index": 86,
     "published_at": "2026-12-27T00:40:21.965042+00:00",
     "category": "Biology"
+  },
+  {
+    "quiz_number": 88,
+    "message_id": 4245,
+    "previous_message_id": 4209,
+    "question_index": 87,
+    "published_at": "2026-12-27T06:35:06.480921+00:00",
+    "category": "Science"
   }
 ]
